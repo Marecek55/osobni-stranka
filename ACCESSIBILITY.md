@@ -98,7 +98,7 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 3.1.1 | Language of Page | A | Splněno | Je nastaven. |
+| 3.1.1 | Language of Page | A | Splněno |  Je nastaven lang="cs". |
 | 3.1.2 | Language of Parts | AA | Nevztahuje se | Cizí názvy jsou pouze názvy her. |
 | 3.2.1 | On Focus | A | Splněno | Při zaostření se nic samo nemění. |
 | 3.2.2 | On Input | A | Nevztahuje se | Na stránce nejsou formuláře. |
